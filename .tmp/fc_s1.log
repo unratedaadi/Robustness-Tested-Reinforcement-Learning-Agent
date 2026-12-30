@@ -1,0 +1,2 @@
+[seed 1] 1200000 steps in 782.0s - final rollout mean episode reward: 10.84
+wrote /home/user/.tmp/final_curves_s1/training_curves.json
